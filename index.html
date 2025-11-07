@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tuna DLS Kits</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #222;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #0e7a0d;
+      color: white;
+      padding: 20px 0;
+    }
+
+    h1 {
+      margin: 0;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 10px;
+    }
+
+    .kit {
+      background-color: #f3f3f3;
+      border: 2px solid #d9d9d9;
+      border-radius: 10px;
+      margin: 20px 0;
+      padding: 15px;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    img {
+      max-width: 250px;
+      margin: 10px 0;
+      border-radius: 8px;
+    }
+
+    button {
+      background-color: #e01e1e;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #c01919;
+    }
+
+    footer {
+      background-color: #0e7a0d;
+      color: white;
+      padding: 10px 0;
+      margin-top: 30px;
+    }
+
+    a {
+      color: #0e7a0d;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tuna DLS Kits</h1>
+    <p>Baixe e use os uniformes e o escudo da Tuna Luso Brasileira no Dream League Soccer 2025</p>
+  </header>
+
+  <div class="container">
+    <img src="imagens/logo_tuna.png" alt="Escudo da Tuna Luso" width="150">
+
+    <div class="kit">
+      <h2>🏠 Uniforme Mandante</h2>
+      <img src="imagens/kit_home.png" alt="Kit Mandante">
+      <p>URL: <code id="homeLink">https://seu-site/imagens/kit_home.png</code></p>
+      <button onclick="copiar('homeLink')">Copiar Link</button>
+    </div>
+
+    <div class="kit">
+      <h2>🚗 Uniforme Visitante</h2>
+      <img src="imagens/kit_away.png" alt="Kit Visitante">
+      <p>URL: <code id="awayLink">https://seu-site/imagens/kit_away.png</code></p>
+      <button onclick="copiar('awayLink')">Copiar Link</button>
+    </div>
+
+    <div class="kit">
+      <h2>🧤 Uniforme Goleiro</h2>
+      <img src="imagens/kit_goleiro.png" alt="Kit Goleiro">
+      <p>URL: <code id="gkLink">https://seu-site/imagens/kit_goleiro.png</code></p>
+      <button onclick="copiar('gkLink')">Copiar Link</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>Site criado por James Klaus 💚❤️🤍 | Inspirado na Tuna Luso Brasileira</p>
+  </footer>
+
+  <script>
+    function copiar(id) {
+      const texto = document.getElementById(id).textContent;
+      navigator.clipboard.writeText(texto);
+      alert("Link copiado!");
+    }
+  </script>
+</body>
+</html>
